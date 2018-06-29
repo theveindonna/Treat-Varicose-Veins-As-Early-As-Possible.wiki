@@ -33,7 +33,7 @@ Varicose Veins
 
 **Varicose Veins Signs or Symptoms**
 
-Even though [varicose veins](https://www.theveininstitute.com.au/varicose-veins-2/) will generate in almost any pair of veins in the body, they tend to happen most often in the hind legs.
+Even though [varicose veins](https://bestinau.com.au/complete-guide-varicose-veins/) will generate in almost any pair of veins in the body, they tend to happen most often in the hind legs.
 
 The following thigh symptoms are often identified by patients:
 
